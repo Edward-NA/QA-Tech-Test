@@ -167,4 +167,4 @@ All 16 steps passed. Each step is listed with its duration:
 
 The screenshot of the checkout page and the recorded trace are attached to the test result:
 
-![Screenshots and traces in the Playwright report](eport-screenshots-traces.png)
+![Screenshots and traces in the Playwright report](report-screenshots-traces.png)

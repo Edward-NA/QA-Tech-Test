@@ -161,10 +161,10 @@ npx playwright test
 
 All 16 steps passed. Each step is listed with its duration:
 
-![Test steps in the Playwright report](docs/report-steps.png)
+![Test steps in the Playwright report](report-steps.png)
 
 ### Screenshots and Trace
 
 The screenshot of the checkout page and the recorded trace are attached to the test result:
 
-![Screenshots and traces in the Playwright report](docs/report-screenshots-traces.png)
+![Screenshots and traces in the Playwright report](eport-screenshots-traces.png)

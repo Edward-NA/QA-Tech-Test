@@ -39,14 +39,6 @@ Click **checkout-flow** to see each step, its screenshots, and its trace. Press 
 |------|---------|--------|----------|
 | login, add product, verify cart, and proceed to checkout | Chromium | Passed | ~2–4 s |
 
-### Test Steps
+![Test steps](report-steps.png)
 
-All 16 steps passed. Each step is listed with its duration:
-
-![Test steps in the Playwright report](report-steps.png)
-
-### Screenshots and Trace
-
-The screenshot of the checkout page and the recorded trace are attached to the test result:
-
-![Screenshots and traces in the Playwright report](report-screenshots-traces.png)
+![Screenshots and traces](report-screenshots-traces.png)
